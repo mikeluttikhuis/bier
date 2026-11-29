@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM --platform=$BUILDPLATFORM golang:1.25-alpine
+FROM --platform=$BUILDPLATFORM golang:1.27-alpine
 ARG TARGETOS TARGETARCH
 
 # Set the working directory to /app
